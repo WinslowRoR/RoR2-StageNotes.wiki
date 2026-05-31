@@ -3,3 +3,9 @@
 
 # My custom music cuts off instantly
 * I have no idea what happened
+
+# I don't see AddressableDCCSPool
+* Your Director API is out of date
+
+# My stage sends me into the stage pool the stage is in instead of advancing
+* Your scene isn't registered to the progression, to fix this have R2API.Stages in your project and in your code have "R2API.StageRegistration.RegisterSceneDefToNormalProgression(YourSceneDef)"
