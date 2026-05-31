@@ -1,0 +1,2 @@
+* Very Important if you're making a stage 3! To have Access Nodes in your stage you need to have points of interests setup, and the access nodes prefab
+you DON'T want the "Access Codes Nodes.prefab" you want the "GROUP_ Access Nodes.prefab" instead, have it out of bounds and then it will snap accordingly to one of the points of interest
