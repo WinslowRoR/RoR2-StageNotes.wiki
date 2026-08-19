@@ -10,13 +10,13 @@
 * Install [RoR2 Import Extensions](https://github.com/risk-of-thunder/RoR2ImportExtensions) `https://github.com/risk-of-thunder/RoR2ImportExtensions.git`
 * Install [RoR2EditorKit](https://github.com/risk-of-thunder/RoR2EditorKit) - `https://github.com/risk-of-thunder/RoR2EditorKit.git`
 
-## Importing RoR2
-### Import Config
-* Disable R2API Submodule Installer
+## Import RoR2
 
 ## Downloading Packages via Thunderkit
 ### Plugins to download
 * R2API
 * LocationsOfPrecipitation
 * ShaderSwapper
-* 
+### Plugins to update
+* R2API_Director
+* R2API_Stages
